@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L2 Ryujin Essence</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background: url('bg.jpg') no-repeat center/cover;
+    position: relative;
+}
+.hero::after {
+    content:'';
+    position:absolute;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.7);
+}
+.hero-content {
+    position:relative;
+    z-index:2;
+}
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 72px;
+    letter-spacing: 4px;
+    background: linear-gradient(90deg, #ff3c00, #ffae00, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(255, 80, 0, 0.7), 0 0 40px rgba(255, 0, 0, 0.5);
+}
+.logo::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 3px;
+    margin: 10px auto 0;
+    background: linear-gradient(90deg, transparent, #ff3c00, transparent);
+}
+.subtitle {
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.8;
+}
+.rates {
+    margin:20px 0;
+    font-size:22px;
+    font-weight:600;
+}
+.buttons {
+    margin-top:25px;
+}
+.btn {
+    padding:16px 36px;
+    margin:10px;
+    border-radius:50px;
+    font-weight:700;
+    text-decoration:none;
+    transition:0.4s;
+    background: linear-gradient(90deg, #ff3c00, #ffae00, #ffd700);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.6);
+    position: relative;
+    display: inline-block;
+    z-index:1;
+}
+.btn::after {
+    content: '';
+    display: block;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(90deg,#ff3c00,#ffae00);
+    transition: width 0.4s;
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    z-index:0;
+}
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.9);
+}
+.btn:hover::after {
+    width: 100%;
+}
+
+/* SECTION */
+.section {
+    padding:80px 20px;
+    text-align:center;
+    background: url('bg2.jpg') no-repeat center/cover;
+    position: relative;
+}
+.section::after {
+    content:'';
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.75);
+    z-index:0;
+}
+.section * {
+    position: relative;
+    z-index:2;
+}
+.section h2 {
+    font-size:36px;
+    margin-bottom:40px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width:1200px;
+    margin:auto;
+}
+.card {
+    background:#0f172a;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+.card:hover {
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00eaff;
+}
+.card h3 {
+    font-size:22px;
+    margin-bottom:10px;
+    color:#ffae00;
+}
+.card p {
+    font-size:16px;
+    opacity:0.85;
+    line-height:1.6;
+}
+
+/* VIDEO SECTION */
+.video-section {
+    position: relative;
+    padding: 80px 20px;
+    text-align: center;
+    background: url('bg2.jpg') no-repeat center/cover;
+    overflow: hidden;
+}
+.video-section::after {
+    content:'';
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.6);
+    z-index:0;
+}
+.video-section * {
+    position: relative;
+    z-index:2;
+}
+.video-container {
+    max-width: 900px;
+    margin: 40px auto 0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}
+.video-container video {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+    padding:30px;
+    text-align:center;
+    font-size:14px;
+    opacity:0.8;
+    background: url('bg2.jpg') no-repeat center/cover;
+    position: relative;
+}
+footer::after {
+    content:'';
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.7);
+    z-index:0;
+}
+footer * {
+    position: relative;
+    z-index:2;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="logo">L2 Ryujin Essence</div>
+        <div class="subtitle">High Quality Lineage II Experience</div>
+        <div class="rates">x10 XP • x5 Adena</div>
+        <div class="buttons">
+            <a href="https://drive.google.com/file/d/1WWNkXCgbjMdLF0TuM0oJnzmHRs5ahcUl/view" class="btn download" target="_blank">Download</a>
+            <a href="https://discord.gg/bfV3shBQx6" class="btn discord" target="_blank">Discord</a>
+            <a href="https://www.facebook.com/profile.php?id=61579501426040" class="btn facebook" target="_blank">Facebook</a>
+        </div>
+    </div>
+</section>
+
+<!-- SERVER FEATURES -->
+<section class="section">
+    <h2>Server Features</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Balanced Gameplay</h3>
+            <p>Enjoy a server where PvP and PvE are finely tuned for all players. No overpowered items, fair leveling, and smooth progression ensure every fight feels epic.</p>
+        </div>
+        <div class="card">
+            <h3>Active Community</h3>
+            <p>Join a growing and friendly community with active players online daily. Participate in events, join clans, and make lasting friendships while adventuring.</p>
+        </div>
+        <div class="card">
+            <h3>Fast Progression</h3>
+            <p>With x10 XP and x5 Adena rates, leveling is faster without losing the thrill of exploration. Hunt, quest, and grow your character efficiently!</p>
+        </div>
+        <div class="card">
+            <h3>Epic Boss Fights</h3>
+            <p>Take on challenging raid bosses and earn unique loot. Coordinate with friends and clans to defeat mighty enemies and claim glory.</p>
+        </div>
+        <div class="card">
+            <h3>Custom Events</h3>
+            <p>Engage in exciting server events regularly. From PvP tournaments to seasonal challenges, there’s always something happening to test your skills.</p>
+        </div>
+        <div class="card">
+            <h3>Optimized Server</h3>
+            <p>Our server runs smoothly with minimal lag, ensuring a consistent and immersive gaming experience for all players worldwide.</p>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="section video-section">
+    <h2>Gameplay Preview</h2>
+    <div class="video-container">
+        <video autoplay muted loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 L2 Ryujin Essence - International Gaming Server
+</footer>
+
+</body>
+</html>
